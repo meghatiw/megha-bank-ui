@@ -1,0 +1,107 @@
+:root{
+  --ivory: #fffef6;
+  --blue-500: #0B57A0;
+  --blue-400: #2B8FD6;
+  --muted: #6b7280;
+  --card-shadow: 0 6px 20px rgba(11,87,160,0.12);
+  --radius: 12px;
+}
+
+*{box-sizing:border-box}
+html,body,#root{height:100%; margin:0; font-family: Inter, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial; background: var(--ivory); color:#0f1724;}
+
+.app {
+  min-height:100vh;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  padding:40px;
+}
+
+.container {
+  width:920px;
+  max-width:95%;
+  background: white;
+  border-radius: var(--radius);
+  box-shadow: var(--card-shadow);
+  display:flex;
+  overflow:hidden;
+}
+
+/* left panel */
+.panel-left{
+  width:420px;
+  padding:36px;
+  background: linear-gradient(180deg, rgba(11,87,160,0.06), rgba(43,143,214,0.03));
+  display:flex;
+  flex-direction:column;
+  gap:18px;
+  align-items:flex-start;
+  justify-content:flex-start;
+}
+
+/* right panel */
+.panel-right{
+  flex:1;
+  padding:36px;
+  display:flex;
+  flex-direction:column;
+  gap:18px;
+}
+
+/* logo area */
+.logo-wrap{
+  display:flex;
+  align-items:center;
+  gap:16px;
+}
+.logo-wrap img{ width:140px; height:auto; }
+.brand-title{ font-size:20px; font-weight:700; color:var(--blue-500); margin:0; }
+.brand-sub{ color:var(--blue-400); font-weight:600; margin:0; font-size:13px; }
+
+h2{ margin:0; color:var(--blue-500); }
+
+.form-row{ display:flex; gap:12px; }
+.input, textarea {
+  width:100%;
+  padding:10px 12px;
+  border-radius:10px;
+  border:1px solid #e6edf6;
+  background: #fff;
+  outline:none;
+  font-size:14px;
+}
+.input:focus{ box-shadow: 0 0 0 4px rgba(43,143,214,0.08); border-color:var(--blue-400); }
+
+.controls{ display:flex; gap:12px; margin-top:8px; flex-wrap:wrap; }
+.btn{
+  background: linear-gradient(180deg, var(--blue-400), var(--blue-500));
+  color:white;
+  border:none;
+  padding:10px 16px;
+  border-radius:10px;
+  font-weight:700;
+  cursor:pointer;
+  box-shadow: 0 6px 18px rgba(11,87,160,0.18);
+}
+.btn.secondary{
+  background: transparent;
+  color: var(--blue-500);
+  border: 1px solid rgba(11,87,160,0.12);
+  box-shadow:none;
+}
+
+.small-note{ color:var(--muted); font-size:13px; }
+
+.response-area{
+  margin-top:10px;
+  background:#f8fafc;
+  border-radius:8px;
+  padding:12px;
+  border:1px solid #eef6ff;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, "Roboto Mono", monospace;
+  font-size:13px;
+  white-space:pre-wrap;
+}
+
+.footer{ margin-top:auto; font-size:13px; color:var(--muted); }
